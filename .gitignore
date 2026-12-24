@@ -1,0 +1,15 @@
+# Сборка Maven
+target/
+*.jar
+*.war
+*.class
+
+# Настройки IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Системные файлы и логи
+*.log
+.DS_Store
+Thumbs.db
